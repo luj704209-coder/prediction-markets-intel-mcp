@@ -1,0 +1,12 @@
+{
+  "tool-call": {
+    "eventTitle": "Standard MCP tool call",
+    "eventDescription": "Flat fee for completing a standard prediction market search or single-contract orderbook + Kelly calculation.",
+    "eventPriceUsd": 0.05
+  },
+  "batch-analysis": {
+    "eventTitle": "Cross-platform arbitrage or ensemble weather scan",
+    "eventDescription": "Fee for scanning Polymarket + Kalshi cross-platform divergences or 31-member Open-Meteo GFS weather bracket edges.",
+    "eventPriceUsd": 0.15
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://apify.com/schemas/v1/actor.ide.json",
+  "actorSpecification": 1,
+  "name": "prediction-markets-intel-mcp",
+  "title": "Polymarket, Kalshi & Metaculus Prediction Markets MCP",
+  "description": "Stateless MCP server querying live Polymarket CLOB, Kalshi Trade API, Metaculus, and Open-Meteo Ensemble weather edge with cross-platform divergence detection and Kelly sizing.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 1024,
+  "defaultMemoryMbytes": 256,
+  "usesStandbyMode": true,
+  "meta": {
+    "templateId": "ts-mcp-empty",
+    "generatedBy": "Antigravity with Gemini 3 Pro"
+  },
+  "inputSchema": {
+    "title": "Actor input schema",
+    "description": "Standby MCP Server configuration",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {},
+    "required": []
+  },
+  "outputSchema": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "webServerMcpPath": "/mcp"
+}

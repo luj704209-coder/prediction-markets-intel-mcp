@@ -1,0 +1,33 @@
+{
+  "name": "prediction-markets-intel-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Stateless Pay-Per-Event Apify MCP server unifying Polymarket, Kalshi, Metaculus, and Open-Meteo Ensemble weather edge & Kelly sizing.",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.5",
+    "apify": "^4.0.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@apify/tsconfig": "^0.2.0",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.2",
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  },
+  "scripts": {
+    "start": "npm run start:dev",
+    "start:prod": "node dist/main.js",
+    "start:dev": "tsx src/main.ts",
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "license": "MIT"
+}

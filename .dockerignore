@@ -1,0 +1,15 @@
+.idea
+.vscode
+.zed
+apify_storage
+crawlee_storage
+storage
+node_modules
+.git
+dist
+.github
+tests
+test
+.env
+.env.*
+vitest.config.ts
